@@ -1,0 +1,32 @@
+{
+  "model_name": "naive_bayes",
+  "cv": {
+    "f1_macro": 0.9948713284300658,
+    "f1_macro_std": 0.004192097445921,
+    "accuracy": 0.9948863636363636
+  },
+  "test": {
+    "accuracy": 0.9954545454545455,
+    "precision_macro": 0.9958677685950413,
+    "recall_macro": 0.9954545454545454,
+    "f1_macro": 0.9954431533378901
+  },
+  "test_wrong": 2,
+  "baselines_test": {
+    "dummy_most_frequent": {
+      "accuracy": 0.045454545454545456,
+      "precision_macro": 0.002066115702479339,
+      "recall_macro": 0.045454545454545456,
+      "f1_macro": 0.003952569169960474
+    },
+    "dummy_stratified": {
+      "accuracy": 0.05227272727272727,
+      "precision_macro": 0.05614454000149187,
+      "recall_macro": 0.052272727272727276,
+      "f1_macro": 0.053742932442608776
+    }
+  },
+  "n_rows": 2200,
+  "n_train": 1760,
+  "n_test": 440
+}
